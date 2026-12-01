@@ -51,7 +51,3 @@ hiromichioono.github.io/
 ## 作者
 
 大野 弘道 (Hiromichi Ohno)
-
-## ライセンス
-
-MITライセンス(詳しくは [LICENSE](LICENSE) を参照)

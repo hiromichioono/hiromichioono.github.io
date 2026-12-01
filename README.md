@@ -6,7 +6,7 @@
 
 - 星座をテーマにしたインタラクティブな背景アニメーション
 - モダンでレスポンシブなデザイン
-- カスタムフォントとアニメーション効果
+- アニメーション効果(OS の「視差効果を減らす」設定では停止)
 - 各星座に合わせたカラースキーム
 
 ## 技術スタック
@@ -14,7 +14,7 @@
 - HTML5
 - CSS3 (カスタムプロパティ、アニメーション)
 - JavaScript
-- Google Fonts (Poppins, Space Grotesk)
+- 外部 CDN・Web フォントは不使用(フォントは OS 標準、アイコンはローカルの SVG)
 
 ## ローカルでの実行方法
 
@@ -38,9 +38,14 @@ http://localhost:8000
 ```
 hiromichioono.github.io/
 ├── index.html          # メインのHTMLファイル
-├── images/            # 画像ファイル
-│   └── profile.jpg    # プロフィール画像
-└── .gitignore        # Gitの除外設定ファイル
+├── css/style.css       # スタイル
+├── js/main.js          # 星空の背景・カードの動き
+├── images/
+│   ├── profile.webp    # プロフィール画像
+│   ├── ogp.jpg         # OGP画像(1200x630)
+│   ├── favicon.svg     # ファビコン
+│   └── icons/          # リンク用アイコン(SVG)
+└── .gitignore          # Gitの除外設定ファイル
 ```
 
 ## 作者

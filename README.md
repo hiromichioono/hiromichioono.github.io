@@ -1,4 +1,4 @@
-# Ohno's Link Tree
+# Ohno's Link Hub
 
 星座をテーマにした美しいアニメーション付きのリンクツリーページです。
 
@@ -54,4 +54,4 @@ hiromichioono.github.io/
 
 ## ライセンス
 
-MITライセンス
+MITライセンス(詳しくは [LICENSE](LICENSE) を参照)

@@ -1111,8 +1111,7 @@ footer {
 }
 
 .link-x { background: #000; }
-.link-wikipedia { background: linear-gradient(45deg, #636466, #3a3a3a); }
-.link-youtube { background: linear-gradient(45deg, #FF0000, #CC0000); }
+.link-site { background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); }
 
 .link-text small {
     display: block;

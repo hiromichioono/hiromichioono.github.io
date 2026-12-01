@@ -1111,7 +1111,15 @@ footer {
 }
 
 .link-x { background: #000; }
-.link-site { background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); }
+.link-narrator { background: linear-gradient(135deg, #fde7ef, #e9e2fa 55%, #dff3ea); }
+.link-soccer {
+    /* 国井精一さんのブランドカラー(ロイヤルブルー #002366 / オリジナルピンク #E91E83。値は変えない) */
+    background:
+        linear-gradient(#E91E83, #E91E83) bottom / 100% 3px no-repeat,
+        radial-gradient(circle at 50% 46%, rgba(255, 255, 255, 0.2), transparent 58%),
+        repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.06) 0 12%, transparent 12% 24%),
+        #002366;
+}
 
 .link-text small {
     display: block;
@@ -1179,4 +1187,10 @@ a:focus-visible {
 .link-x img {
     width: 20px;
     height: 20px;
+}
+
+.link-narrator img,
+.link-soccer img {
+    width: 30px;
+    height: 30px;
 }

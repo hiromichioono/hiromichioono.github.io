@@ -818,14 +818,6 @@ body {
 
 .link-fb { background: linear-gradient(45deg, #4267B2, #1877F2); }
 
-.social-icons {
-    display: flex;
-    justify-content: center;
-    gap: 1rem;
-    margin: 1rem 0 1.5rem;
-    perspective: 1000px;
-}
-
 .social-icon {
     position: relative;
     width: 40px;
@@ -889,6 +881,7 @@ footer {
 }
 
 .loader {
+    position: relative;
     width: 80px;
     height: 80px;
     border-radius: 50%;
@@ -1080,10 +1073,6 @@ footer {
         width: 35px;
         height: 35px;
         font-size: 1rem;
-    }
-    
-    .social-icons {
-        gap: 0.8rem;
     }
     
     .social-icon {

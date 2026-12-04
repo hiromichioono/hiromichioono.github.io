@@ -45,6 +45,8 @@ hiromichioono.github.io/
 │   ├── ogp.jpg         # OGP画像(1200x630)
 │   ├── favicon.svg     # ファビコン
 │   └── icons/          # リンク用アイコン(SVG)
+├── scripts/check-links.sh          # 外部リンクが開けるかを確認(X・Facebook は対象外)
+├── .github/workflows/link-check.yml # 上のスクリプトを毎週月曜に自動実行
 └── .gitignore          # Gitの除外設定ファイル
 ```
 

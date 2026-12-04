@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
 # index.html の外部リンク(https://)が開けるかを確認する。
 # X と Facebook は、アカウントがなくても正常を返すことがあるので対象外にする。
+# 自分のサイト(canonical の URL)も、リンク切れの確認ではないので対象外にする。
 # 使い方: bash scripts/check-links.sh
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
 
-SKIP='^https://([a-z0-9-]+\.)?(x\.com|twitter\.com|facebook\.com)(/|$)'
+SKIP='^https://(([a-z0-9-]+\.)?(x\.com|twitter\.com|facebook\.com)|hiromichioono\.github\.io)(/|$)'
 
 urls=$(grep -oE 'href="https://[^"]+"' index.html | sed -E 's/^href="//; s/"$//' | sort -u | grep -vE "$SKIP" || true)
 

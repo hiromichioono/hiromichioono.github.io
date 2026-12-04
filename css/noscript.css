@@ -1,0 +1,4 @@
+/* JavaScript が動かないときにだけ読み込む(index.html の <noscript>) */
+.loading-screen {
+    display: none;
+}

@@ -38,6 +38,7 @@ http://localhost:8000
 hiromichioono.github.io/
 ├── index.html          # メインのHTMLファイル
 ├── css/style.css       # スタイル
+├── css/noscript.css    # JS が動かないときにローディング画面を隠す
 ├── js/main.js          # 星空の背景・カードの動き
 ├── images/
 │   ├── profile.webp    # プロフィール画像

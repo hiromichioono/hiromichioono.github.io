@@ -1,0 +1,18 @@
+# 大野弘道(Hiromichi Ohno)
+
+> マーケター & AIプログラマー・大野弘道(Hiromichi Ohno / Oono)の公式リンク集です。生成AIなどを使って、マーケティングに必要な作業をサポートしています。AIによる反復作業の自動化で、1人社長の月100時間の自由時間創造に貢献することを目指しています。Kaggle(AIコンテスト)やVibe Coding(AI技術を使った教育アプリの開発)にも挑戦中です。お問い合わせ・ご依頼は X の DM で受け付けています。
+
+## プロフィール
+
+- [公式リンク集](https://hiromichioono.github.io/): プロフィールと各リンクの一覧
+
+## 本人の発信
+
+- [X(@heros_road)](https://x.com/heros_road): 2025年から運用中。お問い合わせ・ご依頼の窓口(DM)
+- [Facebook](https://www.facebook.com/hiromichi.oono.3): 2024年まで運用(現在は停止中)
+- [GitHub](https://github.com/hiromichioono): このリンク集のソースコードなど
+
+## パートナー
+
+- [國井千聖](https://chisatokunii.github.io/): ナレーター。次世代のナレーターへの発信プロジェクト
+- [国井精一](https://kunii-seiichi.github.io/): サッカー指導者。次世代のサッカー監督への発信プロジェクト

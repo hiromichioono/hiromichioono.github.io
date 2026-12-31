@@ -11,7 +11,7 @@
 - [X(@heros_road)](https://x.com/heros_road): 2025年から運用中。お問い合わせ・ご依頼の窓口(DM)
 - [GitHub](https://github.com/hiromichioono): このリンク集のソースコードなど
 
-## パートナー
+## 制作したサイト(依頼主のリンク集)
 
-- [國井千聖](https://chisatokunii.github.io/): ナレーター。次世代のナレーターへの発信プロジェクト
-- [国井精一](https://kunii-seiichi.github.io/): サッカー指導者。次世代のサッカー監督への発信プロジェクト
+- [國井千聖のリンク集](https://chisatokunii.github.io/): ナレーター・國井千聖さんの依頼を受けて制作。次世代のナレーターへの発信プロジェクト
+- [国井精一のリンク集](https://kunii-seiichi.github.io/): サッカー指導者・国井精一さんの依頼を受けて制作。次世代のサッカー監督への発信プロジェクト

@@ -57,7 +57,7 @@ hiromichioono.github.io/
 
 ChatGPT や Google の AI モードなどが「大野弘道」を正しく理解し、各リンクを本人の情報として結び付けられるようにしています。
 
-- **構造化データ**:`index.html` の `<head>` にある `application/ld+json` に、人物情報(名前・別表記・肩書)と、本人のリンク(`sameAs`、X と GitHub)、パートナー(`knows`)を書いています。名前は「大野弘道」「Hiromichi Ohno」「Hiromichi Oono」のどれで探されても同じ人とわかるようにしています
+- **構造化データ**:`index.html` の `<head>` にある `application/ld+json` に、人物情報(名前・別表記・肩書)と、本人のリンク(`sameAs`、X と GitHub)、依頼を受けて制作したサイト(`WebSite` の `creator`)と依頼主(`knows`)を書いています。名前は「大野弘道」「Hiromichi Ohno」「Hiromichi Oono」のどれで探されても同じ人とわかるようにしています
 - **llms.txt**:AI 向けの案内です。プロフィールと各リンクの説明を Markdown で書いています
 - **robots.txt・sitemap.xml**:すべてのクローラーにサイト全体の読み込みを許可し、ページの一覧の場所を伝えています
 - X は本人のアカウントなので、リンクに `rel="me"` を付けています。Facebook は運用を止めているので、構造化データと llms.txt には入れていません
@@ -66,7 +66,7 @@ ChatGPT や Google の AI モードなどが「大野弘道」を正しく理解
 ### リンクを追加・変更したとき
 
 1. `index.html` のリンク
-2. `index.html` の構造化データ(`sameAs` または `knows`)
+2. `index.html` の構造化データ(`sameAs`、または制作したサイトの `WebSite` と `knows`)
 3. `llms.txt` の該当する行
 4. `sitemap.xml` の `lastmod` を更新日にする
 

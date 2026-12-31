@@ -45,10 +45,32 @@ hiromichioono.github.io/
 │   ├── ogp.jpg         # OGP画像(1200x630)
 │   ├── favicon.svg     # ファビコン
 │   └── icons/          # リンク用アイコン(SVG)
+├── llms.txt            # AI 向けの案内(プロフィールと各リンクの説明)
+├── robots.txt          # クローラーへの読み込み許可とサイトマップの場所
+├── sitemap.xml         # 公開ページの一覧
 ├── scripts/check-links.sh          # 外部リンクが開けるかを確認(X・Facebook は対象外)
 ├── .github/workflows/link-check.yml # 上のスクリプトを毎週月曜に自動実行
 └── .gitignore          # Gitの除外設定ファイル
 ```
+
+## AI 対応(構造化データ・llms.txt)
+
+ChatGPT や Google の AI モードなどが「大野弘道」を正しく理解し、各リンクを本人の情報として結び付けられるようにしています。
+
+- **構造化データ**:`index.html` の `<head>` にある `application/ld+json` に、人物情報(名前・別表記・肩書)と、本人のリンク(`sameAs`、X と GitHub)、依頼を受けて制作したサイト(`WebSite` の `creator`)と依頼主(`knows`)を書いています。名前は「大野弘道」「Hiromichi Ohno」「Hiromichi Oono」のどれで探されても同じ人とわかるようにしています
+- **llms.txt**:AI 向けの案内です。プロフィールと各リンクの説明を Markdown で書いています
+- **robots.txt・sitemap.xml**:すべてのクローラーにサイト全体の読み込みを許可し、ページの一覧の場所を伝えています
+- X は本人のアカウントなので、リンクに `rel="me"` を付けています。Facebook は運用を止めているので、構造化データと llms.txt には入れていません
+- 構造化データは内容を表示する JS ではないため、Content-Security-Policy の対象外で、そのまま読まれます。書いたあとは [リッチリザルト テスト](https://search.google.com/test/rich-results) で URL を確かめると安心です
+
+### リンクを追加・変更したとき
+
+1. `index.html` のリンク
+2. `index.html` の構造化データ(`sameAs`、または制作したサイトの `WebSite` と `knows`)
+3. `llms.txt` の該当する行
+4. `sitemap.xml` の `lastmod` を更新日にする
+
+の4か所をそろえてください。
 
 ## 作者
 
